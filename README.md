@@ -9,7 +9,7 @@ Data sourced from [Maven Analytics](https://mavenanalytics.io/data-playground/le
 ---
 
 ## Project Overview
-This project involves exploring Lego set data primarily for practicing data analysis techniques and building filters in Power BI. The focus is on understanding the dataset and preparing it for visualization.
+This project involves exploring Lego set data primarily for practicing data analysis using SQL and Power BI. The focus is on understanding the dataset and preparing it for visualization.
 
 ---
 
