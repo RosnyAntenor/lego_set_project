@@ -3,9 +3,6 @@
 ## Source
 Data sourced from [Maven Analytics](https://mavenanalytics.io/data-playground/lego-sets)
 
-## Initial Data Details
-- Initial row count: 18,456
-
 ---
 
 ## Project Overview
